@@ -1,0 +1,7 @@
+{
+  "name": "footybite-cloudflare-pages",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Footybite static frontend and Cloudflare Pages Functions starter",
+  "scripts": {"build": "echo 'Static Cloudflare Pages project; no build step required.'"}
+}
